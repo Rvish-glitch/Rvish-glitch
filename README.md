@@ -31,7 +31,6 @@ Active merged contributor to foundational numerical computing libraries:
     - Standardized `np.nan_to_num` copy semantics and `ValueError` exception boundaries for NumPy 2.0+.
     - Updated static typing definitions and function overloads in `numpy/lib/_type_check_impl.pyi` to enforce runtime API consistency with type checkers.
 
-
 ---
 
 ### 🚀 Featured Repositories
@@ -68,7 +67,7 @@ Active merged contributor to foundational numerical computing libraries:
     </td>
   </tr>
   <tr>
-    <td colspan="2">
+    <td width="50%">
       <h3 align="center"><a href="https://github.com/Rvish-glitch/nutripy">🥗 NutriScan</a></h3>
       <p align="center"><i>Real-Time Barcode & Nutritional Intelligence Platform</i></p>
       <ul>
@@ -81,6 +80,38 @@ Active merged contributor to foundational numerical computing libraries:
         <img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/SQLite-In--Memory-003B57?style=flat-square&logo=sqlite&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-Container-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center"><a href="https://github.com/Rvish-glitch/Nightgrid">🛰️ Nightgrid</a></h3>
+      <p align="center"><i>Real-Time Fleet Geofencing & Alert System</i></p>
+      <ul>
+        <li>Nanosecond-level <b>Go</b> Ray-Casting spatial engine with O(1) bounding-box pruning.</li>
+        <li>Concurrency-safe <b>Gorilla WebSocket</b> hub broadcasting instant entry/exit violation alerts.</li>
+        <li>Interactive <b>React + TypeScript + Leaflet</b> dashboard with live telemetry simulation & <b>PostGIS</b>.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Go-Gin-00ADD8?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostGIS-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-TypeScript-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Docker-GHCR-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3 align="center"><a href="https://github.com/Rvish-glitch">🤖 ShopFloor Copilot</a></h3>
+      <p align="center"><i>Agentic Corrective RAG Assistant</i></p>
+      <ul>
+        <li>Stateful Corrective RAG workflow using <b>LangGraph</b> (StateGraph) and <b>LangChain LCEL</b> with conditional routing, relevance grading, and query rewrites.</li>
+        <li>Hybrid retrieval pipeline combining <b>ChromaDB</b> semantic search with <b>BM25</b> sparse retrieval and active-revision filtering (<code>is_active</code>).</li>
+        <li>Async <b>FastAPI</b> backend with Web Speech API voice input, execution trace logging, and grounded-answer refusal guardrails.</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/LangGraph-Agentic%20RAG-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+        <img src="https://img.shields.io/badge/ChromaDB-Vector%20DB-FF6F00?style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white" />
       </p>
     </td>
   </tr>
