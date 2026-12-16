@@ -100,7 +100,7 @@ Active merged contributor to foundational numerical computing libraries:
   </tr>
   <tr>
     <td colspan="2">
-      <h3 align="center"><a href="https://github.com/Rvish-glitch">🤖 ShopFloor Copilot</a></h3>
+      <h3 align="center"><a href="https://github.com/Rvish-glitch/shopfloor-copilot">🤖 ShopFloor Copilot</a></h3>
       <p align="center"><i>Agentic Corrective RAG Assistant</i></p>
       <ul>
         <li>Stateful Corrective RAG workflow using <b>LangGraph</b> (StateGraph) and <b>LangChain LCEL</b> with conditional routing, relevance grading, and query rewrites.</li>
